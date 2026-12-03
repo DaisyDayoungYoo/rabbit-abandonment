@@ -8,7 +8,17 @@
 
 &nbsp;
 
-Start writing your story here. Replace this paragraph with your own words. Everything you type in this file appears in the reading column below the opener, and the title, tagline and byline come from settings.toml.&nbsp;
+Dec 8, 2026
+
+In 2026, 0.7% of U.S. households owned a rabbit, according to the [American Veterinary Medical Association.](https://www.avma.org/resources-tools/reports-statistics/us-pet-ownership-statistics) Yet for many, rabbits were once a familiar part of childhood — often a first pet.
+
+But how much do you really know about rabbits?
+
+Do you know how much it costs to care for one? Or why spaying and neutering matter?
+
+Think you know what it takes to care for rabbits? Take our challenge\!
+
+&nbsp;
 
 ```
 embed: pullquote
@@ -42,5 +52,17 @@ credit: Map: Daisy Yoo · Source: organization websites and listings, team repor
 <iframe title="Rabbit shelters and rescues in the Bay Area" src="assets/rabbit-shelters-map.html" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
 
 ```
+
+&nbsp;
+
+```
+
+lock_scroll: true
+caption: Rabbit Veterinary Resources in the East Bay Area
+credit: Map: Julie Yu · Source: House Rabbit Society
+<iframe title="East Bay Rabbit Veterinary Resources" src="https://www.google.com/maps/d/u/0/embed?mid=1ckSFHg_zCfoU2SoqT43YC0eG2slzQN8&ehbc=2E312F" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
+```
+
+&nbsp;
 
 &nbsp;

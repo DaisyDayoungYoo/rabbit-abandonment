@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why adopted rabbits come back</title>
+<style>
+  /* Brown theme with yellow + orange accents (fixed; does not switch with light/dark mode) */
+  .viz-root {
+    color-scheme: dark;
+    --surface-1: #563c2b;     /* medium brown background */
+    --surface-2: #654935;     /* lighter brown panel */
+    --text-primary: #fbf3e8;  /* cream text */
+    --text-secondary: #e2d0bd;
+    --rule: #775a45;
+    --yellow: #ffd34d;        /* headline accents: kicker, big number, highlight */
+    --accent: #f08a30;        /* orange data marks: housing, moving & cost of care */
+    --context: #e3d3c2;       /* all other stated reasons */
+    --unknown: #8a6c56;       /* reason not specified */
+    --track: #4c3425;
+  }
+
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #563c2b; }
+  .viz-root {
+    max-width: 720px; margin: 0 auto; padding: 28px 20px 24px;
+    background: var(--surface-1); color: var(--text-primary);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .kicker {
+    font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--yellow); margin: 0 0 8px;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 700;
+    font-size: clamp(26px, 5vw, 36px); line-height: 1.12; margin: 0 0 10px; letter-spacing: -.01em;
+  }
+  .dek { color: var(--text-secondary); margin: 0 0 24px; max-width: 58ch; font-size: 16px; }
+  .hl { color: var(--yellow); font-weight: 700; }
+
+  /* ---------- hero + rabbit rows ---------- */
+  .hero { background: var(--surface-2); border-radius: 14px; padding: 24px 26px; }
+  .hero-top { display: flex; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+  .big { font-family: Georgia, serif; font-size: clamp(64px, 14vw, 96px); line-height: .9; font-weight: 700; color: var(--yellow); margin: 0; font-variant-numeric: tabular-nums; }
+  .big-label { font-size: 16px; margin: 0 0 4px; max-width: 30ch; }
+  .iso { display: grid; gap: 14px; }
+  .iso-row { cursor: default; transition: opacity .15s; }
+  .iso-head { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
+  .iso-lab { font-size: 15px; font-weight: 600; }
+  .iso-n { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+  .iso-row.story .iso-lab, .iso-row.story .iso-n { color: var(--yellow); }
+  .iso-row.story .iso-n { font-size: 24px; }
+  .iso-row.unknown { border-top: 1px dashed var(--rule); padding-top: 14px; }
+  .iso-row.unknown .iso-lab, .iso-row.unknown .iso-n { color: var(--text-secondary); font-weight: 600; }
+  /* 22 equal columns + a small spacer after every 5, so every row fills the box on the same grid */
+  .iso-icons { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 2px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 2px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 2px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 2px minmax(0, 1fr) minmax(0, 1fr); column-gap: 2px; }
+  .grid-caption { font-size: 12px; color: var(--text-secondary); margin-top: 14px; }
+  .rabbit { width: 100%; height: auto; aspect-ratio: 1; display: block;
+    opacity: 0; transform: translateY(5px) scale(.7);
+    transition: opacity .3s ease, transform .35s cubic-bezier(.3,1.6,.5,1); }
+  .rabbit.on { opacity: 1; transform: none; }
+  .iso.dim .iso-row:not(.match) { opacity: .35; }
+
+  /* ---------- grouped bars ---------- */
+  h2 { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-secondary); margin: 34px 0 6px; font-weight: 700; }
+  .group { margin-top: 18px; }
+  .group-head {
+    display: flex; justify-content: space-between; align-items: baseline;
+    border-bottom: 1px solid var(--rule); padding-bottom: 5px; margin-bottom: 8px;
+    font-weight: 700; font-size: 14px;
+  }
+  .group-head .tot { font-variant-numeric: tabular-nums; color: var(--text-secondary); font-weight: 600; }
+  .group.story .group-head { border-bottom: 2px solid var(--accent); color: var(--yellow); }
+  .group.story .group-head .tot { color: var(--yellow); }
+
+  .row { display: grid; grid-template-columns: minmax(150px, 38%) 1fr; gap: 12px; align-items: center; padding: 5px 0; border-radius: 6px; }
+  .row:hover { background: var(--surface-2); }
+  .row .lab { font-size: 14px; }
+  .track { position: relative; height: 18px; }
+  .bar {
+    height: 18px; width: 0; border-radius: 0 4px 4px 0; background: var(--context);
+    transition: width .9s cubic-bezier(.2,.8,.2,1);
+  }
+  .group.story .bar { background: var(--accent); }
+  .val { position: absolute; top: 50%; transform: translateY(-50%); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; padding-left: 7px; white-space: nowrap; opacity: 0; transition: opacity .3s .6s; }
+  .in .val { opacity: 1; }
+
+  /* ---------- footer ---------- */
+  .foot { margin-top: 26px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 12px; color: var(--text-secondary); }
+  .foot p { margin: 4px 0; }
+  details { margin-top: 10px; font-size: 13px; }
+  summary { cursor: pointer; color: var(--text-secondary); }
+  table { border-collapse: collapse; margin-top: 8px; width: 100%; }
+  th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--rule); }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; }
+
+  .tip {
+    position: fixed; pointer-events: none; z-index: 10; max-width: 240px;
+    background: #fbf3e8; color: #4a3424;
+    font: 13px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 13px; line-height: 1.35; padding: 8px 10px; border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0,0,0,.18); opacity: 0; transition: opacity .12s;
+  }
+  .tip b { display: block; }
+
+  @media (max-width: 560px) {
+    .hero { padding: 20px 16px; }
+    .iso-icons { column-gap: 1px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 1px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 1px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 1px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 1px minmax(0, 1fr) minmax(0, 1fr); }
+    .iso-lab { font-size: 14px; }
+    .row { grid-template-columns: 1fr; gap: 3px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .rabbit, .bar, .val { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="viz-root" id="viz">
+  <p class="kicker">House Rabbit Society · Returned adoptions</p>
+  <h1>Housing and money are behind 1 in 5 rabbit returns</h1>
+  <p class="dek">When adopters bring a rabbit back to House Rabbit Society, <span class="hl">housing problems, moving and the cost of care</span> together account for 21% of returns, nearly as many as the single most common reason, the death of a bonded companion rabbit.</p>
+
+  <section class="hero" aria-label="Summary">
+    <div class="hero-top">
+      <p class="big">21%</p>
+      <p class="big-label">of returned rabbits came back because of housing, moving or the cost of care, nearly tied with the top reason</p>
+    </div>
+    <div class="iso" id="iso" role="img" aria-label="Rows of rabbit icons, each representing 1% of returns: rabbit companionship 22, housing, moving and cost of care 21, family and life changes 21, health 14, and reason not specified 22."></div>
+    <div class="grid-caption">Each rabbit = 1% of returns</div>
+  </section>
+
+  <h2>Every reason, grouped</h2>
+  <div id="bars"></div>
+
+  <details>
+    <summary>View data table</summary>
+    <table id="tbl"><thead><tr><th>Group</th><th>Reason</th><th class="n">Share of returns</th></tr></thead><tbody></tbody></table>
+  </details>
+
+  <div class="foot">
+    <p>Note: Shares are of rabbits returned to House Rabbit Society after adoption. Stated reasons sum to 78%; HRS did not specify the reason for the remaining 22%. "Housing, moving &amp; cost of care" combines landlord/housing issues (6%), moving out of state or country (6%) and inability to afford basic or vet care (9%).</p>
+    <p>Source: House Rabbit Society · Chart: Daisy Yoo</p>
+  </div>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bun" viewBox="0 0 24 24">
+    <ellipse cx="9.2" cy="5.6" rx="2.1" ry="5.2" transform="rotate(-12 9.2 5.6)"/>
+    <ellipse cx="14.8" cy="5.6" rx="2.1" ry="5.2" transform="rotate(12 14.8 5.6)"/>
+    <circle cx="12" cy="11.6" r="4.4"/>
+    <ellipse cx="12" cy="18.2" rx="6.6" ry="4.9"/>
+    <circle cx="18.6" cy="19.2" r="1.7"/>
+  </symbol>
+</svg>
+
+<script>
+const groups = [
+  { name: "Housing, moving & cost of care", story: true, rows: [
+    ["Can't afford basic or vet care", 9],
+    ["Landlord/housing issues", 6],
+    ["Moving out of state or country", 6] ] },
+  { name: "Rabbit companionship", rows: [
+    ["Bonded rabbit friend passed away", 19],
+    ["Failed to bond with other rabbit", 2],
+    ["Conflict with other pets in the home", 1] ] },
+  { name: "Family & life changes", rows: [
+    ["Family/household changes (college, new family member)", 18],
+    ["Child lost interest", 3] ] },
+  { name: "Health", rows: [
+    ["Allergic to rabbit", 10],
+    ["Owner health issue/owner passed away", 3],
+    ["Human health problem in the family", 1] ] }
+];
+const UNKNOWN = 22;
+const max = 19;
+
+const tip = document.getElementById("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1; moveTip(e); }
+function moveTip(e) {
+  const x = Math.min(e.clientX + 14, window.innerWidth - tip.offsetWidth - 8);
+  const y = e.clientY - tip.offsetHeight - 12;
+  tip.style.left = x + "px"; tip.style.top = (y < 8 ? e.clientY + 18 : y) + "px";
+}
+function hideTip() { tip.style.opacity = 0; }
+
+/* ---------- rabbit rows (one row per type of reason) ---------- */
+const iso = document.getElementById("iso");
+const isoRows = groups.map(g => ({ name: g.name, story: !!g.story, rows: g.rows, n: g.rows.reduce((a, r) => a + r[1], 0) }))
+  .sort((a, b) => b.n - a.n || (b.story ? 1 : 0) - (a.story ? 1 : 0));
+isoRows.push({ name: "Reason not specified by HRS", unknown: true, n: UNKNOWN, rows: [] });
+isoRows.forEach(r => {
+  const row = document.createElement("div");
+  row.className = "iso-row" + (r.story ? " story" : "") + (r.unknown ? " unknown" : "");
+  const color = r.story ? "var(--accent)" : r.unknown ? "var(--unknown)" : "var(--context)";
+  let icons = "";
+  for (let i = 0; i < r.n; i++) { const col = i + Math.floor(i / 5) + 1; /* skip spacer columns */
+    icons += `<svg class="rabbit" viewBox="0 0 24 24" style="fill:${color};grid-column:${col}"><use href="#bun"/></svg>`; }
+  row.innerHTML = `<div class="iso-head"><span class="iso-lab">${r.name}</span><span class="iso-n">${r.n}%</span></div><div class="iso-icons">${icons}</div>`;
+  const detail = r.rows.map(([reason, n]) => `${reason}: ${n}%`).join("<br>");
+  row.addEventListener("mouseenter", e => { iso.classList.add("dim"); row.classList.add("match");
+    showTip(e, `<b>${r.name} · ${r.n}%</b>${detail || "HRS did not give a reason for these returns"}`); });
+  row.addEventListener("mousemove", moveTip);
+  row.addEventListener("mouseleave", () => { iso.classList.remove("dim"); row.classList.remove("match"); hideTip(); });
+  iso.appendChild(row);
+});
+const grid = iso;
+
+/* ---------- bars ---------- */
+const bars = document.getElementById("bars");
+const tbody = document.querySelector("#tbl tbody");
+groups.forEach(g => {
+  const total = g.rows.reduce((a, r) => a + r[1], 0);
+  const el = document.createElement("div");
+  el.className = "group" + (g.story ? " story" : "");
+  el.innerHTML = `<div class="group-head"><span>${g.name}</span><span class="tot">${total}%</span></div>`;
+  g.rows.forEach(([reason, n]) => {
+    const row = document.createElement("div");
+    row.className = "row";
+    row.innerHTML = `<div class="lab">${reason}</div>
+      <div class="track"><div class="bar" data-w="${(n / max) * 82}"></div><span class="val">${n}%</span></div>`;
+    row.addEventListener("mouseenter", e => showTip(e, `<b>${reason}</b>${n}% of returns · ${g.name}`));
+    row.addEventListener("mousemove", moveTip);
+    row.addEventListener("mouseleave", hideTip);
+    el.appendChild(row);
+    tbody.insertAdjacentHTML("beforeend", `<tr><td>${g.name}</td><td>${reason}</td><td class="n">${n}%</td></tr>`);
+  });
+  bars.appendChild(el);
+});
+tbody.insertAdjacentHTML("beforeend", `<tr><td>—</td><td>Reason not specified</td><td class="n">${UNKNOWN}%</td></tr>`);
+
+/* ---------- animate on scroll ---------- */
+function positionVals(root) {
+  root.querySelectorAll(".bar").forEach(b => {
+    b.style.width = b.dataset.w + "%";
+    b.nextElementSibling.style.left = b.dataset.w + "%";
+  });
+}
+function popRabbits() {
+  grid.querySelectorAll(".iso-row").forEach((row, k) =>
+    row.querySelectorAll(".rabbit").forEach((r, i) => setTimeout(() => r.classList.add("on"), k * 120 + i * 22)));
+}
+const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reduce || !("IntersectionObserver" in window)) {
+  grid.querySelectorAll(".rabbit").forEach(r => r.classList.add("on"));
+  bars.classList.add("in"); positionVals(bars);
+} else {
+  new IntersectionObserver((ents, obs) => ents.forEach(en => {
+    if (!en.isIntersecting) return;
+    if (en.target === grid) popRabbits();
+    else { en.target.classList.add("in"); positionVals(en.target); }
+    obs.unobserve(en.target);
+  }), { threshold: 0.25 }).observe(grid);
+  const io2 = new IntersectionObserver((ents, obs) => ents.forEach(en => {
+    if (!en.isIntersecting) return;
+    en.target.classList.add("in"); positionVals(en.target); obs.unobserve(en.target);
+  }), { threshold: 0.2 });
+  bars.querySelectorAll(".group").forEach(g => io2.observe(g));
+}
+</script>
+<script>
+/* Tells the page that embeds this chart how tall it is, so the iframe resizes itself
+   (uses the same message format as Datawrapper, so the article's Datawrapper resize script handles it). */
+(function () {
+  var root = document.querySelector(".viz-root");
+  function send() {
+    if (window.parent === window) return;
+    var h = Math.ceil(root.getBoundingClientRect().height);
+    window.parent.postMessage({ "datawrapper-height": { "rabbit-returns": h } }, "*");
+  }
+  window.addEventListener("load", send);
+  window.addEventListener("resize", send);
+  if ("ResizeObserver" in window) new ResizeObserver(send).observe(root);
+  send();
+})();
+</script>
+</body>
+</html>

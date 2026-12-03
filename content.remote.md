@@ -24,7 +24,13 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 &nbsp;
 
 ```
-size: large
+<iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-chart.html" scrolling="no" style="width:100%;border:none;" height="1600"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+```
+
+&nbsp;
+
+```
+<iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-adoption-chart.html" scrolling="no" style="width:100%;border:none;" height="1000"></iframe>
 ```
 
 &nbsp;

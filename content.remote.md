@@ -34,3 +34,13 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 ```
 
 &nbsp;
+
+```
+lock_scroll: true
+caption: Rabbit shelters and rescues in the Bay Area. Hover over or tap a rabbit for hours and contact details.
+credit: Map: Daisy Yoo · Source: organization websites and listings, team reporting
+<iframe title="Rabbit shelters and rescues in the Bay Area" src="assets/rabbit-shelters-map.html" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
+
+```
+
+&nbsp;

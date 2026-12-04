@@ -41,6 +41,8 @@ Meet three rabbits who ended up in a shelter. Their stories are just a glimpse o
 
 \[Rabbit Photos\]
 
+&nbsp;
+
 Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
 \[Owner Interview\]
@@ -80,6 +82,17 @@ But just a few months after Marvin joined their family in their two-bedroom Rich
 &nbsp;
 
 Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help. After nine months, she found a small apartment in Oakland where she could bring Marvin home.
+
+&nbsp;
+
+```
+embed: image
+source: Claudia2.png
+alt: Claudia Herrera-Ochoa and her rabbit, Marvin.
+caption: Claudia Herrera-Ochoa and her rabbit, Marvin. 
+credit: Courtesy of Claudia Herrera-Ochoa
+size: full
+```
 
 &nbsp;
 

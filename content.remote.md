@@ -33,23 +33,20 @@ position: right
 background: rabbit1.png
 alt: Name: Empire Apple (Courtesy of House Rabbit Society)
 
-Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine.
+Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine. (Courtesy of House Rabbit Society)
 
 ---
 background: rabbit2.png
 alt: Name: Starry Night (Courtesy of House Rabbit Society)
 
-Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. 
+Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. (Courtesy of House Rabbit Society)
 
 ---
 background: rabbit3.png
 alt: Name: Fernando Bundoza
 
 Fernando, a 2-year-old male rabbit, was transferred to House Rabbit Society after a shelter veterinarian was unable to perform surgery for an infected, severely swollen testicle. HRS performed the necessary surgery, and he has since recovered and is ready for adoption.
-
 ```
-
-&nbsp;
 
 Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
@@ -82,7 +79,7 @@ source: Claudia2.png
 alt: Claudia Herrera-Ochoa and her rabbit, Marvin.
 caption: Claudia Herrera-Ochoa and her rabbit, Marvin. 
 credit: Courtesy of Claudia Herrera-Ochoa
-size: full
+size: 120
 ```
 
 &nbsp;

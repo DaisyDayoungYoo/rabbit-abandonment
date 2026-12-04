@@ -110,6 +110,7 @@ credit: Map: Daisy Dayoung Yoo · Source: organization websites and listings, te
 Most of the facilities do not collect data on rabbit surrenders and adoptions. The House Rabbit Society, a rabbit shelter in Richmond, was the only facility among those we contacted that provided this data.
 
 ```
+size: 120
 <iframe title="More rabbits are coming in than going out" src="assets/rabbit-intake-1-summary.html" scrolling="no" style="width:100%;border:none;display:block;" height="320"></iframe>
 <div style="height:14px"></div>
 <iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-2-chart.html" scrolling="no" style="width:100%;border:none;display:block;" height="700"></iframe>
@@ -118,7 +119,7 @@ Most of the facilities do not collect data on rabbit surrenders and adoptions. T
 &nbsp;
 
 ```
-size: full
+size: 190
 <iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-side-by-side.html" scrolling="no" style="width:100%;border:none;" height="900"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 ```
 

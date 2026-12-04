@@ -8,8 +8,6 @@
 
 &nbsp;
 
-Dec 8, 2026
-
 In 2026, 0.7% of U.S. households owned a rabbit, according to the [American Veterinary Medical Association.](https://www.avma.org/resources-tools/reports-statistics/us-pet-ownership-statistics) Yet for many, rabbits were once a familiar part of childhood — often a first pet.
 
 But how much do you really know about rabbits?
@@ -27,9 +25,75 @@ cite: Someone you interviewed
 A memorable sentence from your reporting, pulled out of the story so it stands on its own.
 ```
 
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.&nbsp;
+&nbsp;
+
+\[Game\]
+
+The goal of this game isn't to scare you, but to show that being small and adorable doesn't make rabbits easy to care for.
 
 &nbsp;
+
+Like cats and dogs, rabbits can end up abandoned on the streets or surrendered to shelters.
+
+Meet three rabbits who ended up in a shelter. Their stories are just a glimpse of a much larger problem.
+
+&nbsp;
+
+\[Rabbit Photos\]
+
+Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
+
+\[Owner Interview\]
+
+&nbsp;
+
+In late 2022, Herrera-Ochoa, a Richmond resident in the East Bay, spotted a rabbit on her neighbor’s balcony. During a storm, the rabbit was hiding under a flap of a UPS box, surrounded by feces.
+
+&nbsp;
+
+When Herrera-Ochoa realized the rabbit was not being properly cared for, she offered to take him in. “I don’t know how to take care of a rabbit, but if you want, I can take him off your hands,” she told her neighbor.
+
+&nbsp;
+
+Herrera-Ochoa recalled that it took only about two minutes for her and her daughter, Camila, to decide to take Marvin in.
+
+&nbsp;
+
+But just a few months after Marvin joined their family in their two-bedroom Richmond apartment, Herrera-Ochoa was evicted and had to find a new place to live.
+
+&nbsp;
+
+\[2nd video here\]
+
+&nbsp;
+
+Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help. After nine months, she found a small apartment in Oakland where she could bring Marvin home.
+
+&nbsp;
+
+```
+embed: pullquote
+cite: Herrera-Ochoa
+
+“For me, it was more about making sure I could find a place with enough space for us. But I never thought about giving him up because he’s my responsibility. It’s like I already saved him from one situation, and now I’m going to do it again,”
+```
+
+&nbsp;
+
+To find out how many rabbits are surrendered each year and identify trends over the past five years, our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.
+
+&nbsp;
+
+```
+lock_scroll: true
+caption: Rabbit shelters and rescues in the Bay Area. Hover over or tap a rabbit for hours and contact details.
+credit: Map: Daisy Yoo · Source: organization websites and listings, team reporting
+<iframe title="Rabbit shelters and rescues in the Bay Area" src="assets/rabbit-shelters-map.html" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
+```
+
+&nbsp;
+
+Most of the facilities do not collect data on rabbit surrenders and adoptions. The House Rabbit Society, a rabbit shelter in Richmond, was the only facility among those we contacted that provided this data.
 
 &nbsp;
 
@@ -45,13 +109,11 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 &nbsp;
 
-```
-lock_scroll: true
-caption: Rabbit shelters and rescues in the Bay Area. Hover over or tap a rabbit for hours and contact details.
-credit: Map: Daisy Yoo · Source: organization websites and listings, team reporting
-<iframe title="Rabbit shelters and rescues in the Bay Area" src="assets/rabbit-shelters-map.html" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
+Beyond housing challenges, access to veterinary care is another major difficulty rabbit owners face.
 
-```
+“Rabbits are considered exotic pet companions. Unlike cats and dogs, not every veterinarian will see a rabbit or feel comfortable treating one. Regular veterinary school does not cover rabbit health and wellness in depth,” said Amber Tadena, executive director of the House Rabbit Society.
+
+Here are the veterinarians who care for rabbits.
 
 &nbsp;
 
@@ -64,5 +126,13 @@ credit: Map: Julie Yu · Source: House Rabbit Society
 ```
 
 &nbsp;
+
+Tadena also emphasized the importance of understanding rabbits’ needs before adopting one.
+
+“They’re not good starter pets. They are quite difficult. So having a dog or a cat beforehand goes a long way in educating you on rabbits,” Tadena said.
+
+She also recommended keeping rabbits indoors and noted that they typically live eight to 10 years. She said rabbits should be spayed or neutered.
+
+“Spaying and neutering helps not just with having accidental litters, but also curbing those behavioral problems like chewing, digging. Things that could upset us, but the rabbit needs to do naturally as part of their typical behaviors,” Tadena said.
 
 &nbsp;

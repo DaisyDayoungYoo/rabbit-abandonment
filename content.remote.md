@@ -18,15 +18,6 @@ Think you know what it takes to care for rabbits? Take our challenge\!
 
 &nbsp;
 
-```
-embed: pullquote
-cite: Someone you interviewed
-
-A memorable sentence from your reporting, pulled out of the story so it stands on its own.
-```
-
-&nbsp;
-
 \[Game\]
 
 The goal of this game isn't to scare you, but to show that being small and adorable doesn't make rabbits easy to care for.
@@ -36,10 +27,6 @@ The goal of this game isn't to scare you, but to show that being small and adora
 Like cats and dogs, rabbits can end up abandoned on the streets or surrendered to shelters.
 
 Meet three rabbits who ended up in a shelter. Their stories are just a glimpse of a much larger problem.
-
-&nbsp;
-
-\[Rabbit Photos\]
 
 &nbsp;
 

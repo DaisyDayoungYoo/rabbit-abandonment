@@ -47,12 +47,40 @@ Meet three rabbits who ended up in a shelter. Their stories are just a glimpse o
 embed: image
 source: rabbit1.png
 alt: Name: Empire Apple(Courtesy: House Rabbit Society)
-Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine.
 caption: Name: Empire Apple(Courtesy: House Rabbit Society)
-Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine.
 float: right
 size: text
 ```
+
+&nbsp;
+
+Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine.
+
+```
+embed: image
+source: rabbit2.png
+alt: Name: Starry Night(Courtesy: House Rabbit Society)
+caption: Name: Starry Night(Courtesy: House Rabbit Society)
+float: right
+size: text
+```
+
+&nbsp;
+
+Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections.&nbsp;
+
+```
+embed: image
+source: rabbit3.png
+alt: Name: Fernando Bundoza
+caption: Name: Fernando Bundoza
+float: right
+size: text
+```
+
+&nbsp;
+
+Fernando, a 2-year-old male rabbit, was transferred to House Rabbit Society after a shelter veterinarian was unable to perform surgery for an infected, severely swollen testicle. HRS performed the necessary surgery, and he has since recovered and is ready for adoption.
 
 &nbsp;
 
@@ -77,11 +105,11 @@ Herrera-Ochoa recalled that it took only about two minutes for her and her daugh
 ```
 
 embed: image
-source:Claudia1.jpg
+source: Claudia1.jpg
 alt: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 caption: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 credit: Photo by Shao-Chen Hsu
-size: full
+size: text
 ```
 
 &nbsp;
@@ -104,7 +132,7 @@ source: Claudia2.png
 alt: Claudia Herrera-Ochoa and her rabbit, Marvin.
 caption: Claudia Herrera-Ochoa and her rabbit, Marvin. 
 credit: Courtesy of Claudia Herrera-Ochoa
-size: full
+size: text
 ```
 
 &nbsp;

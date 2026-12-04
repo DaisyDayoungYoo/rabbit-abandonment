@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rabbit intake vs. adoptions at House Rabbit Society, 2020–2026</title>
+<style>
+  /* Yellow background, white cards, brown text, orange accents */
+  .viz-root {
+    color-scheme: light;
+    /* Background = the yellow used in rabbit-returns-chart.html; white, brown and orange on top */
+    --surface-1: #fee69e;     /* pale yellow background */
+    --surface-2: #e8be8a;     /* warm light caramel-brown cards */
+    --text-primary: #563c2b;  /* brown text (= returns chart background) */
+    --text-secondary: #6e4e38;
+    --rule: rgba(86,60,43,.28);
+    --grid: rgba(86,60,43,.14);
+    --num: #563c2b;           /* brown: big numbers */
+    --emph: #b14a08;          /* deep orange: kicker */
+    --intake: #d45a0c;        /* orange line: rabbits taken in */
+    --adopt: #563c2b;         /* brown line: rabbits adopted out */
+    --gap: #f9bf86;           /* soft opaque orange fill between the lines */ /* white fill between the lines */
+    --cared: #8a6046;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; }
+  .viz-root {
+    max-width: 1000px; margin: 0 auto; padding: 32px 36px 30px; border-radius: 28px;
+    background: var(--surface-1); color: var(--text-primary);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .kicker { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--emph); margin: 0 0 8px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(26px, 5vw, 36px); line-height: 1.12; margin: 0 0 10px; }
+  .dek { color: var(--text-secondary); margin: 0 0 22px; max-width: 60ch; font-size: 16px; }
+  .y { color: var(--num); font-weight: 700; box-shadow: inset 0 -0.45em 0 rgba(255,255,255,.75); }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 0; }
+  .stat { background: var(--surface-2); border-radius: 12px; padding: 14px 16px; }
+  .stat .n { font-family: Georgia, serif; font-size: 34px; font-weight: 700; line-height: 1; color: #111; font-variant-numeric: tabular-nums; }
+  .stat .l { font-size: 13px; color: #111; margin-top: 6px; }
+
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; color: var(--text-secondary); margin-bottom: 4px; }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .ln { width: 18px; height: 3px; border-radius: 2px; display: inline-block; }
+  .sq { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .axis text { fill: var(--text-secondary); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .gridline { stroke: var(--grid); stroke-width: 1; }
+  .line { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+  .dot { stroke: #fffaf0; stroke-width: 2; }
+  .endlab { font-size: 13px; font-weight: 700; }
+  .cross { stroke: var(--text-secondary); stroke-width: 1; stroke-dasharray: 3 3; opacity: 0; }
+  .hit { fill: transparent; cursor: crosshair; }
+  .draw { stroke-dasharray: var(--len); stroke-dashoffset: var(--len); transition: stroke-dashoffset 1.4s cubic-bezier(.3,.7,.2,1); }
+  .in .draw { stroke-dashoffset: 0; }
+  .fade { opacity: 0; transition: opacity .6s .9s; }
+  .in .fade { opacity: 1; }
+
+  h2 { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--text-secondary); margin: 26px 0 4px; font-weight: 700; }
+
+  .foot { margin-top: 22px; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 12px; color: var(--text-secondary); }
+  .foot p { margin: 4px 0; }
+  details { margin-top: 12px; font-size: 13px; }
+  summary { cursor: pointer; color: var(--text-secondary); }
+  table { border-collapse: collapse; margin-top: 8px; width: 100%; }
+  th, td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--rule); font-variant-numeric: tabular-nums; }
+  th:first-child, td:first-child { text-align: left; }
+
+  .tip {
+    position: fixed; pointer-events: none; z-index: 10; min-width: 170px;
+    background: #563c2b; color: #fbf3e8; padding: 9px 11px; border-radius: 8px;
+    font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    box-shadow: 0 6px 20px rgba(61,38,24,.3); opacity: 0; transition: opacity .12s;
+  }
+  .tip b { font-size: 14px; }
+  .tip .r { display: flex; justify-content: space-between; gap: 14px; }
+  .tip .k { display: inline-flex; align-items: center; gap: 6px; }
+  .tip i { width: 10px; height: 3px; border-radius: 2px; display: inline-block; }
+
+  @media (max-width: 560px) {
+    .viz-root { padding: 24px 18px 22px; border-radius: 22px; }
+    .stats { grid-template-columns: 1fr; }
+    .stat .n { font-size: 30px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .draw, .fade { transition: none !important; stroke-dashoffset: 0 !important; opacity: 1 !important; }
+  }
+</style>
+</head>
+<body>
+<div class="viz-root" id="viz">
+  <p class="kicker">House Rabbit Society · 2020–2026</p>
+  <h1>More rabbits are coming in than going out</h1>
+  <p class="dek">In six of the last seven years, House Rabbit Society took in more rabbits than it adopted out. In 2026 intake reached <span class="y">183 rabbits</span>, the most since at least 2020.</p>
+
+  <div class="stats">
+    <div class="stat"><div class="n">183</div><div class="l">rabbits taken in during 2026, the highest in the seven years</div></div>
+    <div class="stat"><div class="n">+42%</div><div class="l">rise in intake from 2025 (129) to 2026 (183)</div></div>
+    <div class="stat"><div class="n">130</div><div class="l">more rabbits taken in than adopted out, 2020–2026 combined</div></div>
+  </div>
+
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+/* Tells the page that embeds this chart how tall it is, so the iframe resizes itself
+   (uses the same message format as Datawrapper, so the article's Datawrapper resize script handles it). */
+(function () {
+  var root = document.querySelector(".viz-root");
+  function send() {
+    if (window.parent === window) return;
+    var h = Math.ceil(root.getBoundingClientRect().height);
+    window.parent.postMessage({ "datawrapper-height": { "rabbit-intake-1": h } }, "*");
+  }
+  window.addEventListener("load", send);
+  window.addEventListener("resize", send);
+  if ("ResizeObserver" in window) new ResizeObserver(send).observe(root);
+  send();
+})();
+</script>
+</body>
+</html>

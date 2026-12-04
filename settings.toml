@@ -98,7 +98,7 @@ heading_color = ""
 link_color = "#0b5fa5"
 # Width of the reading column (roughly 8 to 12 words per line).
 max_width = "40rem"
-paragraph_spacing = "1.3em"
+paragraph_spacing = "1em"
 # Color of the bar beside an indented quotation (leave empty to use link_color).
 blockquote_color = ""
 pullquote_font = "Quattrocento"
@@ -110,7 +110,7 @@ table_classes = "table table-bordered"
 
 [embeds]
 # Vertical breathing room above and below every photo, chart, video, etc.
-gutter = "3rem"
+gutter = "1.5rem"
 # How much wider than the text column a "large" (default) embed is.
 # 1.5 means one-and-a-half times the text width.
 large_scale = 1.6

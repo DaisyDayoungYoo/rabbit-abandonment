@@ -43,6 +43,19 @@ Meet three rabbits who ended up in a shelter. Their stories are just a glimpse o
 
 &nbsp;
 
+```
+embed: image
+source: rabbit1.png
+alt: Name: Empire Apple(Courtesy: House Rabbit Society)
+Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine.
+caption: Name: Empire Apple(Courtesy: House Rabbit Society)
+Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine.
+float: right
+size: text
+```
+
+&nbsp;
+
 Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
 \[Owner Interview\]

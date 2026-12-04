@@ -18,7 +18,16 @@ Think you know what it takes to care for rabbits? Take our challenge\!
 
 &nbsp;
 
-\[Game\]
+&nbsp;
+
+```
+embed: iframe
+source: https://daisydayoungyoo.github.io/bunny-game/
+title: Play the bunny game
+height: 600
+```
+
+&nbsp;
 
 The goal of this game isn't to scare you, but to show that being small and adorable doesn't make rabbits easy to care for.
 

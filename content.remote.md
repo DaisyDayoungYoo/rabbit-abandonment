@@ -122,7 +122,7 @@ To find out how many rabbits are surrendered each year and identify trends over 
 ```
 lock_scroll: true
 caption: Rabbit shelters and rescues in the Bay Area. Hover over or tap a rabbit for hours and contact details.
-credit: Map: Daisy Yoo · Source: organization websites and listings, team reporting
+credit: Map: Daisy Dayoung Yoo · Source: organization websites and listings, team reporting
 <iframe title="Rabbit shelters and rescues in the Bay Area" src="assets/rabbit-shelters-map.html" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
 ```
 
@@ -141,13 +141,17 @@ Most of the facilities do not collect data on rabbit surrenders and adoptions. T
 &nbsp;
 
 ```
+size: 120
 <iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-2-chart.html" scrolling="no" style="width:100%;border:none;" height="700"></iframe>
+
 ```
 
 &nbsp;
 
 ```
-<iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-1-summary.html" scrolling="no" style="width:100%;border:none;" height="800"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+size: full
+<iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-side-by-side.html" scrolling="no" style="width:100%;border:none;" height="900"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+
 ```
 
 &nbsp;

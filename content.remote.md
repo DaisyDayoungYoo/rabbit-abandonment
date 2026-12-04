@@ -13,8 +13,8 @@ Do you know how much it costs to care for one? Or why spaying and neutering matt
 Think you know what it takes to care for rabbits? Take our challenge\!
 
 ```
-size: 250
-<iframe src="https://daisydayoungyoo.github.io/bunny-game/" title="Bunny game" width="100%" height="600" style="border:0;"></iframe>
+size: full
+<iframe src="https://daisydayoungyoo.github.io/bunny-game/" title="Bunny game" width="1280" height="860" style="border:0;"></iframe>
 ```
 
 The goal of this game isn't to scare you, but to show that being small and adorable doesn't make rabbits easy to care for.

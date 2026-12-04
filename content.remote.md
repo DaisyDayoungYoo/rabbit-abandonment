@@ -13,8 +13,11 @@ Do you know how much it costs to care for one? Or why spaying and neutering matt
 Think you know what it takes to care for rabbits? Take our challenge\!
 
 ```
-size: 180
-<iframe src="https://daisydayoungyoo.github.io/bunny-game/" title="Bunny game" width="1280" height="860" style="border:0;"></iframe>
+<iframe
+  src="https://daisydayoungyoo.github.io/bunny-game/"
+  title="Bunny game"
+  style="display:block; width:100%; height:100vh; border:0;"
+></iframe>
 ```
 
 The goal of this game isn't to scare you, but to show that being small and adorable doesn't make rabbits easy to care for.
@@ -71,14 +74,14 @@ source: Claudia1.jpg
 alt: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 caption: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 credit: Photo by Shao-Chen Hsu
-size: text
+size: full
 ```
 
 But just a few months after Marvin joined their family in their two-bedroom Richmond apartment, Herrera-Ochoa was evicted and had to find a new place to live.
 
-\[2nd video here\]
-
 Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help. After nine months, she found a small apartment in Oakland where she could bring Marvin home.
+
+\[2nd video here\]
 
 ```
 embed: image
@@ -86,7 +89,7 @@ source: Claudia2.png
 alt: Claudia Herrera-Ochoa and her rabbit, Marvin.
 caption: Claudia Herrera-Ochoa and her rabbit, Marvin. 
 credit: Courtesy of Claudia Herrera-Ochoa
-size: text
+size: full
 ```
 
 &nbsp;
@@ -95,7 +98,7 @@ size: text
 embed: pullquote
 cite: Herrera-Ochoa
 
-“For me, it was more about making sure I could find a place with enough space for us. But I never thought about giving him up because he’s my responsibility. It’s like I already saved him from one situation, and now I’m going to do it again,”
+“It's a very hard, very big task and responsibility to take on, because to me, some people treat them like property, and some people treat animals like family. And for me, I treat my animals like family.”
 ```
 
 To find out how many rabbits are surrendered each year and identify trends over the past five years, our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.

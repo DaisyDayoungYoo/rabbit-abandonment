@@ -88,7 +88,7 @@ size: 120
 embed: pullquote
 cite: Herrera-Ochoa
 
-“It's a very hard, very big task and responsibility to take on, because to me, some people treat them like property, and some people treat animals like family. And for me, I treat my animals like family.”
+It's a very hard, very big task and responsibility to take on, because to me, some people treat them like property, and some people treat animals like family. And for me, I treat my animals like family.
 ```
 
 To find out how many rabbits are surrendered each year and identify trends over the past five years, our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.

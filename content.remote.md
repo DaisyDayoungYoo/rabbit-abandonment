@@ -16,11 +16,9 @@ Do you know how much it costs to care for one? Or why spaying and neutering matt
 
 Think you know what it takes to care for rabbits? Take our challenge\!
 
-````
 ```
 <iframe src="https://daisydayoungyoo.github.io/bunny-game/" title="Bunny game" width="100%" height="600" style="border:0;"></iframe>
 ```
-````
 
 &nbsp;
 
@@ -132,14 +130,18 @@ credit: Map: Daisy Yoo · Source: organization websites and listings, team repor
 
 Most of the facilities do not collect data on rabbit surrenders and adoptions. The House Rabbit Society, a rabbit shelter in Richmond, was the only facility among those we contacted that provided this data.
 
+&nbsp;
+
 ```
-<iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-chart.html" scrolling="no" style="width:100%;border:none;" height="1600"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+
+<iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-adoption-chart.html" scrolling="no" style="width:100%;border:none;" height="1000"></iframe>
+
 ```
 
 &nbsp;
 
 ```
-<iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-adoption-chart.html" scrolling="no" style="width:100%;border:none;" height="1000"></iframe>
+<iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-chart.html" scrolling="no" style="width:100%;border:none;" height="1600"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 ```
 
 &nbsp;

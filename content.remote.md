@@ -26,37 +26,30 @@ Like cats and dogs, rabbits can end up abandoned on the streets or surrendered t
 Meet three rabbits who ended up in a shelter. Their stories are just a glimpse of a much larger problem.
 
 ```
-embed: image
-source: rabbit1.png
-alt: Name: Empire Apple(Courtesy: House Rabbit Society)
-caption: Name: Empire Apple(Courtesy: House Rabbit Society)
-float: right
-size: text
-```
+embed: scrolly
+position: right
+
+---
+background: rabbit1.png
+alt: Name: Empire Apple (Courtesy of House Rabbit Society)
 
 Empire Apple, formerly named Freckles, was found by a volunteer in San Pablo and taken to Contra Costa Animal Services. When she was found, patches of her fur were missing, and her body was infested with fleas. She also had scabs on her ears, and her underside was soaked in urine.
 
-```
-embed: image
-source: rabbit2.png
-alt: Name: Starry Night(Courtesy: House Rabbit Society)
-caption: Name: Starry Night(Courtesy: House Rabbit Society)
-float: left
-size: text
-```
+---
+background: rabbit2.png
+alt: Name: Starry Night (Courtesy of House Rabbit Society)
 
-Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections.&nbsp;
+Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. 
 
-```
-embed: image
-source: rabbit3.png
+---
+background: rabbit3.png
 alt: Name: Fernando Bundoza
-caption: Name: Fernando Bundoza
-float: right
-size: text
-```
 
 Fernando, a 2-year-old male rabbit, was transferred to House Rabbit Society after a shelter veterinarian was unable to perform surgery for an infected, severely swollen testicle. HRS performed the necessary surgery, and he has since recovered and is ready for adoption.
+
+```
+
+&nbsp;
 
 Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
@@ -74,7 +67,7 @@ source: Claudia1.jpg
 alt: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 caption: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 credit: Photo by Shao-Chen Hsu
-size: full
+size: text
 ```
 
 But just a few months after Marvin joined their family in their two-bedroom Richmond apartment, Herrera-Ochoa was evicted and had to find a new place to live.
@@ -138,6 +131,8 @@ caption: Rabbit Veterinary Resources in the East Bay Area
 credit: Map: Julie Yu · Source: House Rabbit Society
 <iframe title="East Bay Rabbit Veterinary Resources" src="https://www.google.com/maps/d/u/0/embed?mid=1ckSFHg_zCfoU2SoqT43YC0eG2slzQN8&ehbc=2E312F" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
 ```
+
+\[video\]
 
 Tadena also emphasized the importance of understanding rabbits’ needs before adopting one.
 

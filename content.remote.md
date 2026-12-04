@@ -61,7 +61,7 @@ embed: image
 source: rabbit2.png
 alt: Name: Starry Night(Courtesy: House Rabbit Society)
 caption: Name: Starry Night(Courtesy: House Rabbit Society)
-float: right
+float: left
 size: text
 ```
 

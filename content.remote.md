@@ -134,17 +134,27 @@ Most of the facilities do not collect data on rabbit surrenders and adoptions. T
 
 ```
 
-<iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-adoption-chart.html" scrolling="no" style="width:100%;border:none;" height="1000"></iframe>
+<iframe title="More rabbits are coming in than going out" src="assets/rabbit-intake-1-summary.html" scrolling="no" style="width:100%;border:none;" height="320"></iframe>
 
 ```
 
 &nbsp;
 
 ```
-<iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-chart.html" scrolling="no" style="width:100%;border:none;" height="1600"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+<iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-2-chart.html" scrolling="no" style="width:100%;border:none;" height="700"></iframe>
 ```
 
 &nbsp;
+
+```
+<iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-1-summary.html" scrolling="no" style="width:100%;border:none;" height="800"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
+```
+
+&nbsp;
+
+```
+<iframe title="Every reason rabbits were returned, grouped" src="assets/rabbit-returns-2-reasons.html" scrolling="no" style="width:100%;border:none;" height="650"></iframe>
+```
 
 Beyond housing challenges, access to veterinary care is another major difficulty rabbit owners face.
 

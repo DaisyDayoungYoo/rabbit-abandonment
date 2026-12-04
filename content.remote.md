@@ -13,7 +13,7 @@ Do you know how much it costs to care for one? Or why spaying and neutering matt
 Think you know what it takes to care for rabbits? Take our challenge\!
 
 ```
-size: 200
+size: 180
 <iframe src="https://daisydayoungyoo.github.io/bunny-game/" title="Bunny game" width="1280" height="860" style="border:0;"></iframe>
 ```
 

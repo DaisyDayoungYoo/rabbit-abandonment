@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Bay Area rabbits go: shelters and rescues</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  /* Cream background, brown text, orange accent: same family as the two HRS charts */
+  .viz-root {
+    --surface-1: #fbf3e8;
+    --surface-2: #f1e2cf;
+    --text-primary: #563c2b;
+    --text-secondary: #7d6250;
+    --rule: #e2cdb4;
+    --emph: #c25e12;
+    --yes: #d9661a;        /* accepts owner surrenders */
+    --no: #563c2b;         /* does not accept */
+    --unknown: #9a8b7e;    /* not confirmed */
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fbf3e8; }
+  .viz-root {
+    max-width: none; margin: 0; padding: 0;
+    background: var(--surface-1); color: var(--text-primary);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  .dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(86,60,43,.25); display: inline-block; flex: none; }
+  .bun { display: inline-block; flex: none; vertical-align: middle; }
+  .bun-marker { background: none; border: none; }
+  .bun-marker svg { display: block; transition: transform .15s; filter: drop-shadow(0 1px 2px rgba(60,40,25,.35)); }
+  .bun-marker:hover svg { transform: scale(1.18) translateY(-2px); }
+
+  #map { height: 560px; border-radius: 12px; overflow: hidden; border: 1px solid var(--rule); background: #efe6da; }
+  .leaflet-tile-pane { filter: sepia(.12) saturate(.95); }
+  .leaflet-container { font: inherit; }
+
+  /* info card (Leaflet popup) */
+  .leaflet-popup-content-wrapper { border-radius: 12px; background: #fffaf3; color: var(--text-primary); box-shadow: 0 8px 28px rgba(86,60,43,.25); }
+  .leaflet-popup-tip { background: #fffaf3; }
+  .leaflet-popup-content { margin: 14px 16px; width: 280px !important; font-size: 13px; line-height: 1.4; }
+  .card h3 { font-family: Georgia, serif; font-size: 18px; margin: 0 0 2px; line-height: 1.2; }
+  .card .type { color: var(--text-secondary); font-size: 12px; margin-bottom: 8px; }
+  .card dl { margin: 0; display: grid; grid-template-columns: 74px 1fr; gap: 4px 8px; }
+  .card dt { color: var(--text-secondary); font-size: 12px; }
+  .card dd { margin: 0; overflow-wrap: anywhere; }
+  .card .links { margin-top: 10px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .card .links a { font-size: 12px; font-weight: 700; color: #fff; background: var(--text-primary); padding: 5px 9px; border-radius: 999px; text-decoration: none; }
+  .card .links a.ig { background: var(--emph); }
+  .card .note { margin-top: 9px; padding-top: 8px; border-top: 1px solid var(--rule); color: var(--text-secondary); font-size: 12px; }
+  .card a { color: var(--emph); }
+
+
+
+  @media (max-width: 600px) {
+    #map { height: 460px; }
+    .leaflet-popup-content { width: 240px !important; }
+  }
+</style>
+</head>
+<body>
+<div class="viz-root">
+  <div id="map" role="region" aria-label="Map of 9 rabbit shelters and rescues in the Bay Area. Hover over or tap a rabbit for its address, hours and contact details."></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+/* surrender / street: "yes" | "no" | "unknown" · exact: true = street address, false = city only */
+const places = [
+  {
+    name: "Oakland Animal Services", type: "City shelter", exact: true,
+    lat: 37.7806, lng: -122.2300, surrender: "yes", street: "unknown",
+    address: "1101 29th Ave, Oakland",
+    hours: "Rabbit adoptions, no appointment: Thu 12–7 pm; Fri–Sun 12–3 pm",
+    phone: "(510) 535-5602",
+    web: "https://www.oaklandanimalservices.org/adopt/rabbits/",
+    note: "Oakland's only open-admission shelter."
+  },
+  {
+    name: "Contra Costa Animal Services", type: "County shelter", exact: true,
+    lat: 37.9958, lng: -122.0786, surrender: "yes", street: "unknown",
+    address: "4800 Imhoff Pl, Martinez",
+    hours: "Tue–Sat 10 am–5 pm (Wed until 7 pm); closed Sun–Mon",
+    phone: "(925) 608-8400",
+    web: "https://www.contracosta.ca.gov/804/Adoptions"
+  },
+  {
+    name: "FAAS South Shore Adoption Center", type: "Alameda's city shelter (run by Friends of the Alameda Animal Shelter)", exact: true,
+    lat: 37.7568, lng: -122.2505, surrender: "yes", street: "unknown",
+    address: "2228 South Shore Center, Alameda",
+    hours: "Wed–Sun 11 am–5 pm; closed Mon–Tue",
+    phone: "(510) 975-0137",
+    web: "https://www.alamedaanimalshelter.org/about/hours-and-locations.html",
+    note: "Satellite adoption center for cats and rabbits. The main shelter is at 1590 Fortmann Way."
+  },
+  {
+    name: "House Rabbit Society", type: "Nonprofit rabbit rescue", exact: true,
+    lat: 37.9329, lng: -122.3455, surrender: "no", street: "no",
+    address: "148 Broadway, Richmond",
+    hours: "Visits Fri–Sat 11 am–4 pm, Sun 11 am–3 pm (rabbit visits need a booked appointment). Closed Dec 21–Jan 7.",
+    phone: "(510) 970-7575", email: "rabbit-center@houserabbit.org",
+    web: "https://houserabbit.org/visit", ig: "houserabbitsociety",
+    note: "Rabbit-only shelter with low-cost spay/neuter, classes and a pet food pantry."
+  },
+  {
+    name: "RabbitEARS", type: "Volunteer rabbit & guinea pig rescue", exact: true,
+    lat: 37.8503, lng: -122.2604, surrender: "no", street: "unknown",
+    address: "6124 Telegraph Ave, Oakland (Temescal)",
+    hours: "Shop Wed–Sun 12:30–8 pm. Adoptions, grooming and boarding by appointment only.",
+    phone: "(510) 655-3277", email: "rabbitearsrescue@gmail.com",
+    web: "https://www.rabbitears.org/", ig: "rabbitearsrescue"
+  },
+  {
+    name: "Oakland Street Bunz", type: "Grassroots street rescue", exact: false,
+    lat: 37.8044, lng: -122.2712, surrender: "no", street: "yes",
+    address: "Oakland (no public site)",
+    hours: "No public hours; reach out through Instagram or the website contact form.",
+    web: "https://oaklandstreetbunz.com/?page_id=191", ig: "oaklandstreetbunz",
+    note: "One-woman operation that catches rabbits dumped on Oakland streets."
+  },
+  {
+    name: "Bunnies of Berkeley", type: "Community Instagram account", exact: false,
+    lat: 37.8716, lng: -122.2727, surrender: "no", street: "no",
+    address: "Berkeley (no public site)",
+    hours: "No public hours.",
+    ig: "bunnies_of_berkeley"
+  },
+  {
+    name: "East Bay Rabbit Rescue", type: "Volunteer, foster-based rescue", exact: false,
+    lat: 37.6819, lng: -121.7680, surrender: "no", street: "unknown",
+    address: "Livermore (foster homes; no public site)",
+    hours: "Adoption meetings by appointment after an online questionnaire.",
+    web: "https://eastbayrabbit.org/", ig: "eastbayrabbitrescue",
+    note: "Says it no longer accepts rabbits from the public; directs people who find strays to local shelters."
+  },
+  {
+    name: "Contra Costa Rabbit Rescue", type: "Volunteer, foster-based rescue", exact: false,
+    lat: 38.0049, lng: -121.8058, surrender: "unknown", street: "unknown",
+    address: "Antioch (mailing address); events in Martinez and Walnut Creek",
+    hours: "Adoption events: 2nd Sun 1–4 pm, Pet Food Express Martinez; 4th Sat 3–6 pm, Pet Food Express Walnut Creek",
+    email: "Brooke@contracostarabbitrescue.org",
+    web: "https://www.ccrronline.org/"
+  }
+];
+
+const COLOR = { yes: "#d9661a", no: "#563c2b", unknown: "#9a8b7e" };
+const WORD  = { yes: "Yes", no: "No", unknown: "Not confirmed" };
+/* Rabbit icon: white outline drawn underneath, colored fill on top. Approximate locations get a dashed ring. */
+const BUN_SHAPES = '<ellipse cx="8.4" cy="6.4" rx="2.5" ry="5.8" transform="rotate(-10 8.4 6.4)"/><ellipse cx="15.6" cy="6.4" rx="2.5" ry="5.8" transform="rotate(10 15.6 6.4)"/><ellipse cx="12" cy="15.2" rx="7.6" ry="6.8"/>';
+const BUN_FACE = '<circle cx="9.1" cy="14.4" r="1.15"/><circle cx="14.9" cy="14.4" r="1.15"/><ellipse cx="12" cy="17" rx="1.1" ry=".8"/>';
+function bunny(color, approx, size) {
+  const ring = approx ? `<circle cx="12" cy="13" r="11.2" fill="#fffaf3" fill-opacity=".75" stroke="${color}" stroke-width="1.4" stroke-dasharray="2.4 2"/>` : "";
+  return `<svg class="bun" width="${size}" height="${size}" viewBox="-0.5 -0.5 25 25" aria-hidden="true">${ring}
+    <g fill="#fff" stroke="#fff" stroke-width="2.6" stroke-linejoin="round">${BUN_SHAPES}</g>
+    <g fill="${color}">${BUN_SHAPES}</g><g fill="#fffaf3">${BUN_FACE}</g></svg>`;
+}
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function card(p) {
+  const row = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
+  const links = [
+    p.web ? `<a href="${esc(p.web)}" target="_blank" rel="noopener">Website ↗</a>` : "",
+    p.ig ? `<a class="ig" href="https://www.instagram.com/${esc(p.ig)}/" target="_blank" rel="noopener">@${esc(p.ig)} ↗</a>` : ""
+  ].join("");
+  return `<div class="card">
+    <h3>${esc(p.name)}</h3>
+    <div class="type">${esc(p.type)}</div>
+    <dl>
+      ${row("Where", esc(p.address))}
+      ${row("Hours", esc(p.hours))}
+      ${row("Phone", p.phone ? `<a href="tel:${esc(p.phone.replace(/[^0-9+]/g, ""))}">${esc(p.phone)}</a>` : "")}
+      ${row("Email", p.email ? `<a href="mailto:${esc(p.email)}">${esc(p.email)}</a>` : "")}
+      ${row("Owner surrenders", WORD[p.surrender])}
+      ${row("Street rescues", WORD[p.street])}
+    </dl>
+    ${links ? `<div class="links">${links}</div>` : ""}
+    ${p.note ? `<div class="note">${esc(p.note)}</div>` : ""}
+  </div>`;
+}
+
+/* ---------- map ---------- */
+const map = L.map("map", { scrollWheelZoom: false, zoomSnap: 0.25 });
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 19,
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
+
+const markers = places.map(p => {
+  const size = 36;
+  const m = L.marker([p.lat, p.lng], {
+    icon: L.divIcon({ className: "bun-marker", html: bunny("#d9661a", false, size),
+                      iconSize: [size, size], iconAnchor: [size / 2, size * 0.75], popupAnchor: [0, -size * 0.65] }),
+    title: p.name, alt: p.name, riseOnHover: true
+  }).addTo(map);
+  m.bindPopup(card(p), { maxWidth: 300, autoPanPadding: [16, 16], closeButton: true });
+  m.bindTooltip(p.name, { direction: "top", offset: [0, -24], opacity: 0.95 });
+  m.on("mouseover", () => { m.openPopup(); m.closeTooltip(); });
+  return m;
+});
+map.fitBounds(L.featureGroup(markers).getBounds(), { padding: [36, 36] });
+
+
+</script>
+<script>
+/* Tells the page that embeds this map how tall it is, so the iframe resizes itself
+   (same message format as Datawrapper, so the article's Datawrapper resize script handles it). */
+(function () {
+  var root = document.querySelector(".viz-root");
+  function send() {
+    if (window.parent === window) return;
+    window.parent.postMessage({ "datawrapper-height": { "rabbit-shelters-map": Math.ceil(root.getBoundingClientRect().height) } }, "*");
+  }
+  window.addEventListener("load", send);
+  window.addEventListener("resize", send);
+  if ("ResizeObserver" in window) new ResizeObserver(send).observe(root);
+  send();
+})();
+</script>
+</body>
+</html>

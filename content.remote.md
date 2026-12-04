@@ -17,6 +17,7 @@ Do you know how much it costs to care for one? Or why spaying and neutering matt
 Think you know what it takes to care for rabbits? Take our challenge\!
 
 ```
+size: 200
 <iframe src="https://daisydayoungyoo.github.io/bunny-game/" title="Bunny game" width="100%" height="600" style="border:0;"></iframe>
 ```
 
@@ -141,7 +142,7 @@ Most of the facilities do not collect data on rabbit surrenders and adoptions. T
 &nbsp;
 
 ```
-size: 120
+
 <iframe title="Rabbit intake vs. adoptions, 2020-2026" src="assets/rabbit-intake-2-chart.html" scrolling="no" style="width:100%;border:none;" height="700"></iframe>
 
 ```
@@ -155,10 +156,6 @@ size: full
 ```
 
 &nbsp;
-
-```
-<iframe title="Every reason rabbits were returned, grouped" src="assets/rabbit-returns-2-reasons.html" scrolling="no" style="width:100%;border:none;" height="650"></iframe>
-```
 
 Beyond housing challenges, access to veterinary care is another major difficulty rabbit owners face.
 

@@ -16,28 +16,19 @@ Do you know how much it costs to care for one? Or why spaying and neutering matt
 
 Think you know what it takes to care for rabbits? Take our challenge\!
 
-&nbsp;
-
-&nbsp;
-
+````
+```html
+<iframe src="https://daisydayoungyoo.github.io/bunny-game/" title="Bunny game" width="100%" height="600" style="border:0;"></iframe>
 ```
-embed: iframe
-source: https://daisydayoungyoo.github.io/bunny-game/
-title: Play the bunny game
-height: 600
-```
+````
 
 &nbsp;
 
 The goal of this game isn't to scare you, but to show that being small and adorable doesn't make rabbits easy to care for.
 
-&nbsp;
-
 Like cats and dogs, rabbits can end up abandoned on the streets or surrendered to shelters.
 
 Meet three rabbits who ended up in a shelter. Their stories are just a glimpse of a much larger problem.
-
-&nbsp;
 
 ```
 embed: image
@@ -86,11 +77,7 @@ In late 2022, Herrera-Ochoa, a Richmond resident in the East Bay, spotted a rabb
 
 When Herrera-Ochoa realized the rabbit was not being properly cared for, she offered to take him in. “I don’t know how to take care of a rabbit, but if you want, I can take him off your hands,” she told her neighbor.
 
-&nbsp;
-
 Herrera-Ochoa recalled that it took only about two minutes for her and her daughter, Camila, to decide to take Marvin in.
-
-&nbsp;
 
 ```
 
@@ -106,15 +93,9 @@ size: text
 
 But just a few months after Marvin joined their family in their two-bedroom Richmond apartment, Herrera-Ochoa was evicted and had to find a new place to live.
 
-&nbsp;
-
 \[2nd video here\]
 
-&nbsp;
-
 Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help. After nine months, she found a small apartment in Oakland where she could bring Marvin home.
-
-&nbsp;
 
 ```
 embed: image
@@ -151,8 +132,6 @@ credit: Map: Daisy Yoo · Source: organization websites and listings, team repor
 
 Most of the facilities do not collect data on rabbit surrenders and adoptions. The House Rabbit Society, a rabbit shelter in Richmond, was the only facility among those we contacted that provided this data.
 
-&nbsp;
-
 ```
 <iframe title="Why adopted rabbits come back" src="assets/rabbit-returns-chart.html" scrolling="no" style="width:100%;border:none;" height="1600"></iframe><script type="text/javascript">!function(){"use strict";window.addEventListener("message",(function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}}))}();</script>
 ```
@@ -170,8 +149,6 @@ Beyond housing challenges, access to veterinary care is another major difficulty
 “Rabbits are considered exotic pet companions. Unlike cats and dogs, not every veterinarian will see a rabbit or feel comfortable treating one. Regular veterinary school does not cover rabbit health and wellness in depth,” said Amber Tadena, executive director of the House Rabbit Society.
 
 Here are the veterinarians who care for rabbits.
-
-&nbsp;
 
 ```
 

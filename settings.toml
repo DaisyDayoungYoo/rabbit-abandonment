@@ -84,7 +84,7 @@ audio_label_on = "Mute"
 fade_sound_after_scroll = true
 
 [text]
-font = "Fanwood Text"
+font = "Cantarell Text"
 heading_font = "Quattrocento"
 # Small text: captions, byline, dateline, footer, and the text inside
 # timelines and story maps. Usually a sans-serif.

@@ -6,11 +6,13 @@
   This note is a hidden comment and never appears on the website.
 -->
 
-In 2026, 0.7% of U.S. households owned a rabbit, according to the [American Veterinary Medical Association.](https://www.avma.org/resources-tools/reports-statistics/us-pet-ownership-statistics) Yet for many, rabbits were once a familiar part of childhood — often a first pet.
+Approximately one million U.S. households owned a rabbit in 2026, according to the [American Veterinary Medical Association.](https://www.avma.org/resources-tools/reports-statistics/us-pet-ownership-statistics) For many, rabbits were once a familiar part of childhood — a first pet.
 
-But how much do you really know about rabbits?  
-Do you know how much it costs to care for one? Or why spaying and neutering matter?  
-Think you know what it takes to care for rabbits? Take our challenge\!
+But how much do people really know about rabbits?
+
+How much does it cost to care for one? Why is spaying and neutering so important?
+
+Know what it takes to care for rabbits? Take our challenge\!
 
 ```
 <iframe
@@ -20,9 +22,8 @@ Think you know what it takes to care for rabbits? Take our challenge\!
 ></iframe>
 ```
 
-The goal of this game isn't to scare you, but to show that being small and adorable doesn't make rabbits easy to care for.
+Like cats and dogs, rabbits can end up abandoned on the streets or surrendered to shelters.
 
-Like cats and dogs, rabbits can end up abandoned on the streets or surrendered to shelters.  
 Meet three rabbits who ended up in a shelter. Their stories are just a glimpse of a much larger problem.
 
 ```
@@ -55,19 +56,17 @@ Fernando, a 2-year-old male rabbit, was transferred to House Rabbit Society afte
 
 Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
-&nbsp;
-
 ```
 size: large
 caption: Interview with the station manager.
-<iframe width="560" height="315" src="https://youtu.be/R4JRI2xEnUk?si=0VUAOTTygLAw9UBh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/R4JRI2xEnUk?si=6ZpGKMyk3gS0sTDn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-&nbsp;
+In late 2022, Herrera-Ochoa, a Richmond resident in the East Bay, spotted a rabbit on her neighbor’s balcony. During a storm, she found the rabbit hiding under a flap of a UPS box, surrounded by feces.
 
-In late 2022, Herrera-Ochoa, a Richmond resident in the East Bay, spotted a rabbit on her neighbor’s balcony. During a storm, the rabbit was hiding under a flap of a UPS box, surrounded by feces.
+When Herrera-Ochoa realized the rabbit was not being properly cared for, she offered to take him in.&nbsp;
 
-When Herrera-Ochoa realized the rabbit was not being properly cared for, she offered to take him in. “I don’t know how to take care of a rabbit, but if you want, I can take him off your hands,” she told her neighbor.
+“I don’t know how to take care of a rabbit, but if you want, I can take him off your hands,” she told her neighbor.
 
 Herrera-Ochoa recalled that it took only about two minutes for her and her daughter, Camila, to decide to take Marvin in.
 
@@ -82,9 +81,11 @@ size: text
 
 But just a few months after Marvin joined their family in their two-bedroom Richmond apartment, Herrera-Ochoa was evicted and had to find a new place to live.
 
-Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help. After nine months, she found a small apartment in Oakland where she could bring Marvin home.
+Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help.&nbsp;
 
 \[2nd video here\]
+
+After nine months, she found a small apartment in Oakland where she could bring Marvin home.
 
 ```
 embed: image
@@ -104,7 +105,7 @@ cite: Herrera-Ochoa
 It's a very hard, very big task and responsibility to take on, because to me, some people treat them like property, and some people treat animals like family. And for me, I treat my animals like family.
 ```
 
-To find out how many rabbits are surrendered each year and identify trends over the past five years, our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.
+Find out how many rabbits are surrendered each year and identify trends over the past five years. Our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.
 
 ```
 lock_scroll: true

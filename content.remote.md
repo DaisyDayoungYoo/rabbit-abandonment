@@ -58,7 +58,7 @@ Just like the game, financial constraints are one of the biggest challenges peop
 
 ```
 size: large
-caption: Interview with the station manager.
+caption: Claudia's experience
 <iframe width="560" height="315" src="https://www.youtube.com/embed/R4JRI2xEnUk?si=6ZpGKMyk3gS0sTDn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
@@ -83,7 +83,13 @@ But just a few months after Marvin joined their family in their two-bedroom Rich
 
 Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help.&nbsp;
 
-\[2nd video here\]
+```
+size: large
+caption: Claudia's experience2
+<iframe width="560" height="315" src="https://www.youtube.com/embed/C0777dYD_ds?si=E7-NA6SUKSJQCiwm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+&nbsp;
 
 After nine months, she found a small apartment in Oakland where she could bring Marvin home.
 
@@ -143,7 +149,15 @@ credit: Map: Julie Yu · Source: House Rabbit Society
 <iframe title="East Bay Rabbit Veterinary Resources" src="https://www.google.com/maps/d/u/0/embed?mid=1ckSFHg_zCfoU2SoqT43YC0eG2slzQN8&ehbc=2E312F" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
 ```
 
-\[video\]
+&nbsp;
+
+```
+size: large
+caption:  Beyond the Numbers: What HRS Has Learned—and What Can Be Done
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qAi212mdMCI?si=mnpbfC-ujMBUEJP7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+&nbsp;
 
 Tadena also emphasized the importance of understanding rabbits’ needs before adopting one.
 

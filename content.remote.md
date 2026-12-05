@@ -55,7 +55,15 @@ Fernando, a 2-year-old male rabbit, was transferred to House Rabbit Society afte
 
 Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
-\[Owner Interview\]
+&nbsp;
+
+```
+size: large
+caption: Interview with the station manager.
+<iframe width="560" height="315" src="https://youtu.be/R4JRI2xEnUk?si=0VUAOTTygLAw9UBh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+```
+
+&nbsp;
 
 In late 2022, Herrera-Ochoa, a Richmond resident in the East Bay, spotted a rabbit on her neighbor’s balcony. During a storm, the rabbit was hiding under a flap of a UPS box, surrounded by feces.
 

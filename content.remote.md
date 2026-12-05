@@ -57,7 +57,7 @@ Fernando, a 2-year-old male rabbit, was transferred to House Rabbit Society afte
 Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
 ```
-size: full
+size: large
 caption: Claudia's experience
 <iframe width="560" height="315" src="https://www.youtube.com/embed/R4JRI2xEnUk?si=6ZpGKMyk3gS0sTDn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
@@ -84,7 +84,7 @@ But just a few months after Marvin joined their family in their two-bedroom Rich
 Rather than surrender Marvin, Herrera-Ochoa reached out to Amber Tadena, executive director of the House Rabbit Society, a rabbit shelter in Richmond, for help.&nbsp;
 
 ```
-size: full
+size: large
 caption: Claudia's experience2
 <iframe width="560" height="315" src="https://www.youtube.com/embed/C0777dYD_ds?si=E7-NA6SUKSJQCiwm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
@@ -152,7 +152,7 @@ credit: Map: Julie Yu · Source: House Rabbit Society
 ## Beyond the Numbers: What HRS Has Learned—and What Can Be Done
 
 ```
-size: full
+size: large
 caption:  
 <iframe width="560" height="315" src="https://www.youtube.com/embed/qAi212mdMCI?si=mnpbfC-ujMBUEJP7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```

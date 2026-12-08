@@ -48,8 +48,8 @@
   background-size: contain;
   pointer-events: none; /* 메모가 클릭을 막지 않게 */
 }
-.doodle::before { right: calc(100% + 16px); background-position: center top; }   /* 왼쪽, 위에 붙음 */
-.doodle::after  { left: calc(100% + 16px);  background-position: center bottom; } /* 오른쪽, 아래에 붙음 */
+.doodle::before { right: calc(100% + 4px); background-position: right top; }   /* 왼쪽 메모: 그래픽 쪽으로 붙임 */
+.doodle::after  { left: calc(100% + 4px);  background-position: left bottom; } /* 오른쪽 메모: 그래픽 쪽으로 붙임 */
 
 /* 화면이 좁으면 숨기기 */
 @media (max-width: 1000px) {
@@ -87,4 +87,27 @@
   background: url("assets/doodle-crown.png") no-repeat center / contain;
   transform: rotate(-8deg); /* 머리 기울기에 맞춰 살짝 회전 */
   pointer-events: none;
+}
+/* 메모를 그래픽 세로 가운데에 놓기 */
+.doodle-middle::before { background-position: right center; }
+.doodle-middle::after  { background-position: left center; }
+
+/* 노란 차트: 왼쪽은 조금 아래로, 오른쪽은 그보다 살짝 더 아래로 */
+.doodle-chart::before { background-position: right 22%; }
+.doodle-chart::after  { background-position: left 34%; }
+
+/* 노란 차트: 메모 하나 더 (왼쪽 아래, "View data table" 옆) */
+.left2-data-table .story-embed__media { position: relative; }
+.left2-data-table .story-embed__media::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 100%;
+  right: calc(100% + 4px);
+  width: min(230px, calc((100vw - 100%) / 2 - 16px));
+  background: url("assets/doodle-data-table.png") no-repeat right 88% / contain;
+  pointer-events: none;
+}
+@media (max-width: 1000px) {
+  .left2-data-table .story-embed__media::before { display: none; }
 }

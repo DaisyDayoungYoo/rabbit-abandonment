@@ -43,7 +43,8 @@ alt: Name: Starry Night (Courtesy of House Rabbit Society)
 position: left
 
 
-Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. (Courtesy of House Rabbit Society)
+Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. 
+Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. (Courtesy of House Rabbit Society)
 
 ---
 background: rabbit3.png

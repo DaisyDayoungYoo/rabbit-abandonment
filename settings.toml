@@ -101,7 +101,7 @@ max_width = "40rem"
 paragraph_spacing = "1.2em"
 # Color of the bar beside an indented quotation (leave empty to use link_color).
 blockquote_color = ""
-pullquote_font = "Quattrocento"
+pullquote_font = "Source Sans 3"
 pullquote_size = "2.1rem"
 pullquote_color = ""
 # Bootstrap classes added to every table. Options include table-bordered,

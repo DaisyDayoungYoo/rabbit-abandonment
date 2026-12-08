@@ -33,7 +33,6 @@
 /* 인용구 획만 더 두껍게 */
 .pullquote p {
   font-weight: 700;
-  -webkit-text-stroke: 0.7px currentColor;
 }
 /* 손글씨 메모: 그래픽 양옆 여백에 붙이기 */
 .doodle { position: relative; }
@@ -107,6 +106,18 @@
   width: min(230px, calc((100vw - 100%) / 2 - 16px));
   background: url("assets/doodle-data-table.png") no-repeat right 88% / contain;
   pointer-events: none;
+}
+
+/* 소제목(##)을 한 줄로: 넓은 화면에서만 */
+@media (min-width: 1000px) {
+  .story-text > h2 {
+    font-size: 1.5em;          /* 원래 1.85em → 조금 작게 */
+    white-space: nowrap;       /* 줄바꿈 안 함 */
+    width: max-content;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%); /* 가운데 정렬 */
+  }
 }
 @media (max-width: 1000px) {
   .left2-data-table .story-embed__media::before { display: none; }

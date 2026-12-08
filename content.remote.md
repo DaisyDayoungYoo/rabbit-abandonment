@@ -16,6 +16,8 @@ Know what it takes to care for rabbits? Take our challenge\!
 
 ```
 class: doodle left-game-start
+caption: Can You Afford a Rabbit? Raise a rabbit in Bunny Town on a fixed budget.
+credit: Game and illustrations: Daisy Dayoung Yoo · Vet cost estimates: House Rabbit Society
 <iframe
   src="https://daisydayoungyoo.github.io/bunny-game/"
   title="Bunny game"

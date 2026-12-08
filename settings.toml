@@ -103,7 +103,7 @@ paragraph_spacing = "1.2em"
 blockquote_color = ""
 pullquote_font = "Quattrocento"
 pullquote_size = "2.1rem"
-pullquote_color = ""
+pullquote_color = "#c0602a"
 # Bootstrap classes added to every table. Options include table-bordered,
 # table-striped, table-hover, table-sm. Use "table" alone for plain lines.
 table_classes = "table table-bordered"

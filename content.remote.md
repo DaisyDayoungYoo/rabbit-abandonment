@@ -15,6 +15,7 @@ How much does it cost to care for one? Why is spaying and neutering so important
 Know what it takes to care for rabbits? Take our challenge\!
 
 ```
+class: doodle left-game-start right-crown
 <iframe
   src="https://daisydayoungyoo.github.io/bunny-game/"
   title="Bunny game"
@@ -44,7 +45,7 @@ position: left
 
 
 Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. 
-Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. (Courtesy of House Rabbit Society)
+Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. (Courtesy of House Rabbit Society)
 
 ---
 background: rabbit3.png
@@ -93,6 +94,10 @@ caption: Claudia's experience2
 After nine months, she found a small apartment in Oakland where she could bring Marvin home.
 
 ```
+class: doodle left-marvin
+class: crown-marvin
+embed: image
+source: Claudia2.png
 embed: image
 source: Claudia2.png
 alt: Claudia Herrera-Ochoa and her rabbit, Marvin.
@@ -113,6 +118,7 @@ It's a very hard, very big task and responsibility to take on, because to me, so
 Find out how many rabbits are surrendered each year and identify trends over the past five years. Our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.
 
 ```
+class: doodle right-shelter-map
 lock_scroll: true
 caption: Rabbit shelters and rescues in the Bay Area. Hover over or tap a rabbit for hours and contact details.
 credit: Map: Daisy Dayoung Yoo · Source: organization websites and listings, team reporting
@@ -122,6 +128,7 @@ credit: Map: Daisy Dayoung Yoo · Source: organization websites and listings, te
 Most of the facilities do not collect data on rabbit surrenders and adoptions. The House Rabbit Society, a rabbit shelter in Richmond, was the only facility among those we contacted that provided this data.
 
 ```
+class: doodle left-chart-look right-chart-click
 size: 140
 <iframe title="More rabbits are coming in than going out" src="assets/rabbit-intake-1-summary.html" scrolling="no" style="width:86%;margin:0 auto;border:none;display:block;" height="320"></iframe>
 <div style="height:14px"></div>
@@ -142,13 +149,14 @@ Beyond housing challenges, access to veterinary care is another major difficulty
 Here are the veterinarians who care for rabbits.
 
 ```
+class: doodle left-vet-map
 lock_scroll: true
 caption: Rabbit Veterinary Resources in the East Bay Area
 credit: Map: Julie Yu · Source: House Rabbit Society
 <iframe title="East Bay Rabbit Veterinary Resources" src="https://www.google.com/maps/d/u/0/embed?mid=1ckSFHg_zCfoU2SoqT43YC0eG2slzQN8&ehbc=2E312F" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
 ```
 
-### 
+&nbsp;
 
 ## Beyond the Numbers: What HRS Has Learned—and What Can Be Done
 

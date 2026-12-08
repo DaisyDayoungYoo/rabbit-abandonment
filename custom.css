@@ -34,3 +34,41 @@
 .pullquote p {
   font-weight: 700;
 }
+/* 손글씨 메모: 그래픽 양옆 여백에 붙이기 */
+.doodle { position: relative; }
+.doodle::before,
+.doodle::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: min(230px, calc((100vw - 100%) / 2 - 28px)); /* 여백 폭에 맞춤, 최대 230px */
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none; /* 메모가 클릭을 막지 않게 */
+}
+.doodle::before { right: calc(100% + 16px); background-position: center top; }   /* 왼쪽, 위에 붙음 */
+.doodle::after  { left: calc(100% + 16px);  background-position: center bottom; } /* 오른쪽, 아래에 붙음 */
+
+/* 화면이 좁으면 숨기기 */
+@media (max-width: 1000px) {
+  .doodle::before, .doodle::after { display: none; }
+}
+
+/* 메모 이미지 연결 */
+.left-game-start::before   { background-image: url("assets/doodle-game-start.png"); }
+.right-game-start::after   { background-image: url("assets/doodle-game-start.png"); }
+.left-marvin::before       { background-image: url("assets/doodle-marvin.png"); }
+.right-marvin::after       { background-image: url("assets/doodle-marvin.png"); }
+.left-crown::before        { background-image: url("assets/doodle-crown.png"); }
+.right-crown::after        { background-image: url("assets/doodle-crown.png"); }
+.left-shelter-map::before  { background-image: url("assets/doodle-shelter-map.png"); }
+.right-shelter-map::after  { background-image: url("assets/doodle-shelter-map.png"); }
+.left-chart-look::before   { background-image: url("assets/doodle-chart-look.png"); }
+.right-chart-look::after   { background-image: url("assets/doodle-chart-look.png"); }
+.left-chart-click::before  { background-image: url("assets/doodle-chart-click.png"); }
+.right-chart-click::after  { background-image: url("assets/doodle-chart-click.png"); }
+.left-data-table::before   { background-image: url("assets/doodle-data-table.png"); }
+.right-data-table::after   { background-image: url("assets/doodle-data-table.png"); }
+.left-vet-map::before      { background-image: url("assets/doodle-vet-map.png"); }
+.right-vet-map::after      { background-image: url("assets/doodle-vet-map.png"); }

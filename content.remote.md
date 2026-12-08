@@ -178,5 +178,3 @@ size: full
 ```
 
 &nbsp;
-
-&nbsp;

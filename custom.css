@@ -30,3 +30,7 @@
     border-width: 6px;
   }
 }
+/* Make pull quotes bold */
+.pullquote p {
+  font-weight: 700;
+}

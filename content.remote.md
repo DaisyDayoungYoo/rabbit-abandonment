@@ -44,8 +44,8 @@ alt: Name: Starry Night (Courtesy of House Rabbit Society)
 position: left
 
 
-Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond. 
-Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. (Courtesy of House Rabbit Society)
+Starry Night, an adult female rabbit, was found in a park in Los Banos by a local resident and taken to a local shelter before being transferred to House Rabbit Society in Richmond.
+Her ears had been torn down to the ear canals. At HRS, she received spay surgery, RHDV2 vaccination and parasite treatments. She also underwent surgery to widen her healed-over ear canals to prevent future infections. (Courtesy of House Rabbit Society)
 
 ---
 background: rabbit3.png
@@ -118,7 +118,6 @@ It's a very hard, very big task and responsibility to take on, because to me, so
 Find out how many rabbits are surrendered each year and identify trends over the past five years. Our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.
 
 ```
-class: doodle doodle-middle right-shelter-map
 lock_scroll: true
 caption: Rabbit shelters and rescues in the Bay Area. Hover over or tap a rabbit for hours and contact details.
 credit: Map: Daisy Dayoung Yoo · Source: organization websites and listings, team reporting
@@ -128,8 +127,7 @@ credit: Map: Daisy Dayoung Yoo · Source: organization websites and listings, te
 Most of the facilities do not collect data on rabbit surrenders and adoptions. The House Rabbit Society, a rabbit shelter in Richmond, was the only facility among those we contacted that provided this data.
 
 ```
-class: doodle doodle-chart left-chart-look right-chart-click
-class: doodle doodle-chart left-chart-look right-chart-click left2-data-table
+class: left2-data-table
 size: 140
 <iframe title="More rabbits are coming in than going out" src="assets/rabbit-intake-1-summary.html" scrolling="no" style="width:86%;margin:0 auto;border:none;display:block;" height="320"></iframe>
 <div style="height:14px"></div>
@@ -150,7 +148,6 @@ Beyond housing challenges, access to veterinary care is another major difficulty
 Here are the veterinarians who care for rabbits.
 
 ```
-class: doodle left-vet-map
 lock_scroll: true
 caption: Rabbit Veterinary Resources in the East Bay Area
 credit: Map: Julie Yu · Source: House Rabbit Society

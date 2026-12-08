@@ -30,9 +30,10 @@
     border-width: 6px;
   }
 }
-/* Make pull quotes bold */
+/* 인용구 획만 더 두껍게 */
 .pullquote p {
   font-weight: 700;
+  -webkit-text-stroke: 0.7px currentColor;
 }
 /* 손글씨 메모: 그래픽 양옆 여백에 붙이기 */
 .doodle { position: relative; }

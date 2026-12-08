@@ -59,7 +59,7 @@ position: right
 Fernando, a 2-year-old male rabbit, was transferred to House Rabbit Society after a shelter veterinarian was unable to perform surgery for an infected, severely swollen testicle. HRS performed the necessary surgery, and he has since recovered and is ready for adoption.
 ```
 
-Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s take a look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
+Just like the game, financial constraints are one of the biggest challenges people face while caring for a rabbit. Let’s look at Claudia Herrera-Ochoa and Marvin, her rabbit’s story.
 
 ```
 size: large
@@ -117,7 +117,7 @@ cite: Herrera-Ochoa
 It's a very hard, very big task and responsibility to take on, because to me, some people treat them like property, and some people treat animals like family. And for me, I treat my animals like family.
 ```
 
-Find out how many rabbits are surrendered each year and identify trends over the past five years. Our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.
+Find out how many rabbits are surrendered each year and identify trends over the past seven years. Our team contacted nine facilities in the East Bay that care for rabbits. We found that only three accept rabbits surrendered by the public, while the others focus on rescuing rabbits at risk of euthanasia in shelters or those with severe medical conditions.
 
 ```
 lock_scroll: true

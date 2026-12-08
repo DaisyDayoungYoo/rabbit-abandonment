@@ -112,7 +112,6 @@ size: 120
 ```
 embed: pullquote
 cite: Herrera-Ochoa
-
 It's a very hard, very big task and responsibility to take on, because to me, some people treat them like property, and some people treat animals like family. And for me, I treat my animals like family.
 ```
 

@@ -174,7 +174,7 @@ She also recommended keeping rabbits indoors and noted that they typically live 
 
 ```
 size: full
-<img src="assets/bunny-trio.png" alt="Three rabbits" style="display:block;width:130px;margin:3rem 12px 0 auto;">
+<img src="assets/bunny-trio.png" alt="Three rabbits" style="display:block;width:200px;margin:3rem 12px 0 auto;">
 ```
 
 &nbsp;

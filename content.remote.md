@@ -79,7 +79,7 @@ source: Claudia1.jpg
 alt: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 caption: Claudia Herrera-Ochoa and her daughter, Camila, pose with their rabbit, Marvin. 
 credit: Photo by Shao-Chen Hsu
-size: text
+size: 110
 ```
 
 But just a few months after Marvin joined their family in their two-bedroom Richmond apartment, Herrera-Ochoa was evicted and had to find a new place to live.

@@ -122,3 +122,39 @@
 @media (max-width: 1000px) {
   .left2-data-table .story-embed__media::before { display: none; }
 }
+/* 게임 시작 메모 작게 */
+.left-game-start::before { background-size: 70% auto; }
+
+/* View Data Table 메모 작게 */
+.left2-data-table .story-embed__media::before { background-size: 70% auto; }
+
+/* 왕관 작게 (가운데 위치는 그대로) */
+.crown-marvin .story-embed__media::after {
+  left: 22%;
+  top: -2%;
+  width: 24%;
+}
+
+/* 클로즈업 사진 왼쪽 여백에 "Hi! I'm Marvin" 말풍선 */
+.crown-marvin { position: relative; }
+.crown-marvin::before {
+  content: "";
+  position: absolute;
+  top: 4%;
+  right: calc(100% + 8px);
+  width: min(220px, calc((100vw - 100%) / 2 - 16px));
+  aspect-ratio: 596 / 512;
+  background: url("assets/doodle-marvin.png") no-repeat center / contain;
+  pointer-events: none;
+}
+@media (max-width: 1000px) {
+  .crown-marvin::before { display: none; }
+}
+
+/* 인용구 + 소제목: 같은 글꼴, 같은 굵기 (살짝 진하게) */
+.pullquote p,
+.story-text h2 {
+  font-family: "Quattrocento", serif;
+  font-weight: 400;
+  -webkit-text-stroke: 0.5px currentColor;
+}

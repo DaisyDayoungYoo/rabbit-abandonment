@@ -172,4 +172,11 @@ She also recommended keeping rabbits indoors and noted that they typically live 
 
 “Spaying and neutering helps not just with having accidental litters, but also curbing those behavioral problems like chewing, digging. Things that could upset us, but the rabbit needs to do naturally as part of their typical behaviors,” Tadena said.
 
+```
+size: large
+<img src="assets/bunny-trio.png" alt="Three rabbits" style="display:block;width:200px;margin:2rem 0 0 auto;">
+```
+
+&nbsp;
+
 &nbsp;

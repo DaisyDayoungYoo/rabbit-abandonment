@@ -155,8 +155,6 @@ credit: Map: Julie Yu · Source: House Rabbit Society
 <iframe title="East Bay Rabbit Veterinary Resources" src="https://www.google.com/maps/d/u/0/embed?mid=1ckSFHg_zCfoU2SoqT43YC0eG2slzQN8&ehbc=2E312F" scrolling="no" style="width:100%;border:none;" height="570"></iframe>
 ```
 
-&nbsp;
-
 ## Beyond the Numbers: What HRS Has Learned—and What Can Be Done
 
 ```

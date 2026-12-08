@@ -104,7 +104,7 @@
   height: 100%;
    right: calc(100% + 40px);
   width: min(230px, calc((100vw - 100%) / 2 - 16px));
-  background: url("assets/doodle-data-table.png") no-repeat right 0 bottom 135px / contain;
+  background: url("assets/doodle-data-table.png") no-repeat right 0 bottom 170px / contain;
   pointer-events: none;
 }
 

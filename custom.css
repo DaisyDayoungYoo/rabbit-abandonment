@@ -79,10 +79,10 @@
 .crown-marvin .story-embed__media::after {
   content: "";
   position: absolute;
-  left: 17%;     /* 가로 */
-  top: -4%;      /* 세로 */
-  width: 34%;    /* 왕관 크기 */
-  aspect-ratio: 339 / 153;
+    left: 22%;     /* 가로 */
+  top: 3%;       /* 세로 */
+  width: 24%;    /* 왕관 크기 */
+  aspect-ratio: 342 / 153;
   background: url("assets/doodle-crown.png") no-repeat center / contain;
   transform: rotate(-8deg); /* 머리 기울기에 맞춰 살짝 회전 */
   pointer-events: none;
@@ -143,7 +143,7 @@
   top: 4%;
   right: calc(100% + 8px);
   width: min(220px, calc((100vw - 100%) / 2 - 16px));
-  aspect-ratio: 596 / 512;
+  aspect-ratio: 600 / 483;
   background: url("assets/doodle-marvin.png") no-repeat center / contain;
   pointer-events: none;
 }
@@ -158,3 +158,5 @@
   font-weight: 400;
   -webkit-text-stroke: 0.5px currentColor;
 }
+/* 게임 메모: 세로 가운데 */
+.left-game-start::before { background-position: right 40%; }
